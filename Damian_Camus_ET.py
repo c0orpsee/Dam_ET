@@ -1,5 +1,4 @@
-# Evaluacion Final Transversal - FPY1101
-# Sistema de administracion de recorridos - RutaExpress
+
 
 def leer_opcion():
     while True:
@@ -182,7 +181,6 @@ def main():
             except ValueError:
                 distancia = 0
 
-            # el resto de los datos se generan automaticamente
             codigo = "R" + str(len(recorridos) + 1).zfill(3)
             while codigo in recorridos:
                 codigo = "R" + str(int(codigo[1:]) + 1).zfill(3)
